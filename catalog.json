@@ -27,6 +27,12 @@
     "name": "axios",
     "versions": [
       {
+        "version": "1.22.0",
+        "files": [
+          "/libs/axios/1.22.0/axios.min.js"
+        ]
+      },
+      {
         "version": "1.21.1",
         "files": [
           "/libs/axios/1.21.1/axios.min.js"
@@ -353,6 +359,12 @@
   {
     "name": "vue",
     "versions": [
+      {
+        "version": "3.5.47",
+        "files": [
+          "/libs/vue/3.5.47/vue.min.js"
+        ]
+      },
       {
         "version": "3.5.46",
         "files": [
