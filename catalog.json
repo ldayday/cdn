@@ -360,6 +360,12 @@
     "name": "vue",
     "versions": [
       {
+        "version": "3.5.48",
+        "files": [
+          "/libs/vue/3.5.48/vue.min.js"
+        ]
+      },
+      {
         "version": "3.5.47",
         "files": [
           "/libs/vue/3.5.47/vue.min.js"
